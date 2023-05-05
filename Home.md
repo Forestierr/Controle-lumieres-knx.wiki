@@ -14,7 +14,6 @@ Pour le contrôle des lumières, nous utilisons deux types de module, trois US/U
 
 # 2.0 - Liens
 
-Gitlab
 ABB - US/U 4.2
 ABB - SA/S 4.16.2.2
 Explication KNX
@@ -23,26 +22,29 @@ Explication KNX
 
 Pour le projet :
 
-Nom	Nombre	Prix unité	Prix tolal  
-Raspberry Pi 3B+	1	40.90	40.90  
-Raspberry Pi 7" Touchscreen	1	74.90	74.90  
-US/U 4.2	3	83.80	251.40  
-SA/S 4.16.2.2	2	169.60	339.20  
-TBLC 25-105	1	52.00	52.00  
-Fibox ARCA 403015	1	96.90	96.90  
-Total			857.30  
+| **Nom**                     | **Nombre** | **Prix unité** | **Prix tolal  ** |
+|-----------------------------|------------|----------------|------------------|
+| Raspberry Pi 3B+            | 1          | 40.90          | 40.90            |
+| Raspberry Pi 7" Touchscreen | 1          | 74.90          | 74.90            |
+| US/U 4.2                    | 3          | 83.80          | 251.40           |
+| SA/S 4.16.2.2               | 2          | 169.60         | 339.20           |
+| TBLC 25-105                 | 1          | 52.00          | 52.00            |
+| Fibox ARCA 403015           | 1          | 96.90          | 96.90            |
+| Total                       |            |                | 857.30           |
 
 Pour la carte Shield Opto :
 
-Reference	Value	Prix unité	Prix total  
-K2-K13	ASSR-1218	1.75	21  
-x1-x3	WAGO 218-505	3.25	9.75  
-x4	WAGO 218-502	1.55	1.55  
-Total			32.30
+| **Reference** | **Value**    | **Prix unité** | **Prix total  ** |
+|---------------|--------------|----------------|------------------|
+| K2-K13        | ASSR-1218    | 1.75           | 21               |
+| x1-x3         | WAGO 218-505 | 3.25           | 9.75             |
+| x4            | WAGO 218-502 | 1.55           | 1.55             |
+| Total         |              |                | 32.30            |
 
-#4.0 - Schéma Bloc
 
-shemablock.png
+# 4.0 - Schéma Bloc
+
+![shemablock.png](https://raw.githubusercontent.com/Forestierr/Controle-lumieres-knx/main/1_Documentation/IMG_WIKI/shemablock.png)
 
 Comme on peut le voir sur ce shéma block, on utilise plusieurs systèmes de communication.
 Les Gpio du Raspberry contrôl directement le shield opto puis les US/U 4.2.
@@ -55,11 +57,11 @@ Pour contrôler les modules US/U 4.2 de chez ABB, nous utilisons des Optocoupleu
 
 ## 5.1 - Shéma Shield Opto
 
-Schematique.png
+![Schematique.png](https://raw.githubusercontent.com/Forestierr/Controle-lumieres-knx/main/1_Documentation/IMG_WIKI/DOC_FAB/Schematique.png)
 
 ## 5.2 - PCB Shield Opto
 
-GERBER_3D_TOP.PNG GERBER_3D_BOT.PNG
+![GERBER_3D_TOP.PNG](https://raw.githubusercontent.com/Forestierr/Controle-lumieres-knx/main/1_Documentation/IMG_WIKI/DOC_FAB/GERBER_3D_TOP.PNG) ![GERBER_3D_BOT.PNG](https://raw.githubusercontent.com/Forestierr/Controle-lumieres-knx/main/1_Documentation/IMG_WIKI/DOC_FAB/GERBER_3D_BOT.PNG)
 
 # 6.0 - GUI
 
@@ -92,7 +94,7 @@ Le site est constitué de 4 pages distinctes.
 
 La page de login permet de se connecter via un périphérique autre que l'écran tactile.
 
-login.png
+![login.png](https://raw.githubusercontent.com/Forestierr/Controle-lumieres-knx/main/1_Documentation/IMG_WIKI/IMG_GUI/login.png)
 
 ### 6.2.2 - page1
 
@@ -100,7 +102,7 @@ La page 1 contient à gauche un plan de l'atelier qui se modifie selon les lumi�
 A droite, 9 boutons permettent d'allumer séparément chaque rail de lumières. Le bouton en bas à droite permet de se rendre sur la page 2.
 Le logo ELO en haut à droite permet d'accéder aux réglages (admin only).
 
-page1.png
+![page1.png](https://raw.githubusercontent.com/Forestierr/Controle-lumieres-knx/main/1_Documentation/IMG_WIKI/IMG_GUI/page1.png)
 
 ### 6.2.3 page 2
 
@@ -113,9 +115,10 @@ ALL OFF  |  tout éteindre
 G  |  allumer la gauche de l'atelier
 D  |  allumer la droite de l'atelier
 N/C  |  non connecté (réserver pour usage futur)
+
 Le bouton en bas à droite permet de se rendre sur la page 1.
 
-page2.png
+![page2.png](https://raw.githubusercontent.com/Forestierr/Controle-lumieres-knx/main/1_Documentation/IMG_WIKI/IMG_GUI/page2.png)
 
 ### 6.2.4 - Settings
 
@@ -125,7 +128,7 @@ La page settings accessible uniquement par le compte admin permettra de régler 
 
 J'ai aussi réalisé une mise en page pour téléphone.
 
-page1_iphone.png
+![page1_iphone.png](https://raw.githubusercontent.com/Forestierr/Controle-lumieres-knx/main/1_Documentation/IMG_WIKI/IMG_GUI/page1_iphone.png)
 
 # 7.0 - Programmation
 
@@ -248,7 +251,7 @@ Ce qui correspond à l'allumage automatique des lumières à une certaine heure.
 
 Voici son contenu :
 
-config_csv.PNG
+![config_csv.PNG](https://raw.githubusercontent.com/Forestierr/Controle-lumieres-knx/main/1_Documentation/IMG_WIKI/IMG_CODE/python/config_csv.PNG)
 
 ## 7.2 - HTML
 
@@ -338,9 +341,9 @@ Il faut aussi créer deux faux texte pour qu'il agisse correctement avec les rè
 Les fichiers CSS se trouvent dans \5_programmation\nom_de_version\static.
 Il y a 3 fichiers css.
 
-style.css - utilisé pour les pages: page1 et page2.
-login.css - utilisé pour la page: login.
-settings.css - utilisé pour la page: settings.
+* style.css - utilisé pour les pages: page1 et page2.
+* login.css - utilisé pour la page: login.
+* settings.css - utilisé pour la page: settings.
 
 Il y quelques points importants que je vais expliquer ci-dessous.
 
@@ -415,7 +418,7 @@ Pour faire fonctionner votre Raspberry, il vous faudra une image.
 Vous pouvez simplement télécharger Raspberry Pi Imager.
 https://www.raspberrypi.com/software/
 Ou installer la version se trouvant sur le OMVSERVER.
-OMVSERVER\formation\Projets\ControleDesLumiersKNX\raspberry_imager_1.7.1.exe
+~~OMVSERVER\formation\Projets\ControleDesLumiersKNX\raspberry_imager_1.7.1.exe~~
 Installez-le sur votre PC.
 
 Sur l'interface, choisissez l'image de votre choix puis votre carte micro SD.
@@ -438,10 +441,10 @@ Vous pouvez aussi activer VNC et le SSH pour vous faciliter la vie.
 
 ### 8.1.2 - Git clone
 
-Pour cloner le gitlab, copiez cette commande dans votre terminal.
+Pour cloner le github, copiez cette commande dans votre terminal.
 (vérifiez s'il n'a pas été déplacé sous Projets_Ancien_Apprentis)
 
-> git clone http://172.16.32.230/Forestier/controle-des-lumieres-knx
+> git clone https://github.com/Forestierr/Controle-lumieres-knx.git
 
 Vous trouverez ensuite le dossier de la dernière version du server sous 5_Programmation/server.
 
@@ -546,7 +549,7 @@ Mais le problème reste qu'en terme de sécurité, l'http ne crypte pas les comm
 La preuve, en utilisant WireShark (www.wireshark.org) pour "sniffer" les communication entre mon Pc et le Raspberry (server).
 Voici ce que j'ai obtenu:
 
-wireshark_http.PNG
+![wireshark_http.PNG](https://raw.githubusercontent.com/Forestierr/Controle-lumieres-knx/main/1_Documentation/IMG_WIKI/wireshark_http.PNG)
 
 On peut clairement voir toutes les informations de mon login.
 
@@ -577,7 +580,7 @@ C'est-à-dire un formulaire de demande de certificat.
 
 `sudo openssl req -new -key server.key -out server.csr`
 
-server.csr.png
+![server.csr.png](https://raw.githubusercontent.com/Forestierr/Controle-lumieres-knx/main/1_Documentation/IMG_WIKI/server.csr.png)
 
 La seule indication importante est votre nom de domaine "Common Name".
 domaine.tld protègera tous les sous-domaines. sousdomaine.domaine.tld ne protègera que le sous domaine mentionné.
@@ -683,9 +686,9 @@ Pour cela, il vous faudra le logiciel Win32 Disk Imager.
 Banchez la carte SD sur votre PC. Dans l'interface indiquez l'emplacement où ira se stocker votre image et son nom.
 Sélectionnez le périférique, puis cliquez sur "Lire". Il faudra attendre que la copie se face, puis votre image sera copiée.
 
-win32diskimager.PNG
+![win32diskimager.PNG](https://raw.githubusercontent.com/Forestierr/Controle-lumieres-knx/main/1_Documentation/IMG_WIKI/win32diskimager.PNG)
 
-ref: OMVSERVER\formation\Projets\ControleDesLumiersKNX\lightcontrol.img
+ref: ~~OMVSERVER\formation\Projets\ControleDesLumiersKNX\lightcontrol.img~~
 
 # 9.0 - Câblage
 
@@ -697,13 +700,13 @@ COM 	DRV1 	DRV2 	DRV3 	DRV4
 
 Les connecteurs sont connecté aux GPIO suivants:
 
-Connecteur	GPIO
+| **Connecteur** | **GPIO** |
+|----------------|----------|
+| X1             | 0 - 3    |
+| X2             | 4 - 7    |
+| X3             | 8 - 11   |
 
-X1	0 - 3
-X2	4 - 7
-X3	8 - 11
-
-connecteur_shield_octo.png
+![connecteur_shield_octo.png](https://raw.githubusercontent.com/Forestierr/Controle-lumieres-knx/main/1_Documentation/IMG_WIKI/connecteur_shield_octo.png)
 
 # 10.0 - Mécanique
 
@@ -711,7 +714,7 @@ Pour placer l'écran sur la porte du boîtier Fibox, j'ai percé 4 trous et réa
 ref: /1_Documentation/7-inch-display-mechanical-drawing.pdf &
      /1_Documentation/raspberry-pi-3-b-plus-mechanical-drawing.pdf on GitLab.
 
-mecanique_modification.png
+![mecanique_modification.png](https://raw.githubusercontent.com/Forestierr/Controle-lumieres-knx/main/1_Documentation/mecanique_modification.png)
 
 ## 10.1 - Fixation
 
@@ -720,4 +723,4 @@ Sur le premier rail, j'ai placé les trois US/U 4.2 et l'allimentation 5V (TBLC 
 Le deuxième rail sera utilisé par les électriciens.
 Sur le troisième rail, il y a les deux boîtiers SA/S 4.16.2.2.
 
-boitier_complet.png
+![boitier_complet.png](https://raw.githubusercontent.com/Forestierr/Controle-lumieres-knx/main/1_Documentation/IMG_WIKI/boitier_complet.png)
